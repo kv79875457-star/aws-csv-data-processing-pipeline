@@ -1,0 +1,20 @@
+aws-csv-data-processing-pipeline/
+│
+├── README.md
+│
+├── lambda/
+│   └── lambda_function.py
+│
+├── glue/
+│   └── CSV_DATA_FORMATION.py
+│
+├── sample-data/
+│   └── sample.csv
+│
+├── screenshots/
+│   ├── s3-buckets.png
+│   ├── glue-crawler.png
+│   └── glue-etl-job.png
+│
+└── architecture/
+    └── architecture.png
